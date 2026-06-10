@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="160" viewBox="0 0 120 160">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#06b6d4"/><stop offset="100%" stop-color="#0891b2"/></linearGradient></defs>
+  <path d="M60 10 L80 40 L110 45 L88 70 L93 100 L60 85 L27 100 L32 70 L10 45 L40 40 Z" fill="url(#g)" opacity="0.9"/>
+  <text x="60" y="125" text-anchor="middle" fill="#06b6d4" font-size="10" font-weight="700" font-family="Inter,sans-serif">BEST</text>
+  <text x="60" y="140" text-anchor="middle" fill="#06b6d4" font-size="10" font-weight="700" font-family="Inter,sans-serif">CUSTOMER</text>
+  <text x="60" y="155" text-anchor="middle" fill="#888" font-size="8" font-family="Inter,sans-serif">2024</text>
+</svg>

@@ -1,0 +1,77 @@
+.authPage { display: grid; min-height: 100svh; grid-template-columns: minmax(420px, .92fr) minmax(500px, 1.08fr); overflow: hidden; background: #fff; color: #181c25; font-family: Inter, sans-serif; }
+.visualPanel { position: relative; display: flex; min-height: 100svh; flex-direction: column; justify-content: space-between; overflow: hidden; padding: 42px 52px; color: #fff; }
+.visualPanel > img { object-fit: cover; object-position: 54% center; }
+.visualShade { position: absolute; inset: 0; background: linear-gradient(135deg, rgba(3,7,15,.96), rgba(7,19,35,.78) 55%, rgba(4,11,22,.72)); }
+.visualLogo, .mobileLogo { position: relative; z-index: 2; width: fit-content; color: #ff4758; font-size: 30px; font-style: italic; font-weight: 800; letter-spacing: -.08em; line-height: 1; text-decoration: none; }
+.visualCopy { position: relative; z-index: 2; max-width: 560px; }
+.visualCopy > span { display: block; margin-bottom: 16px; color: #ff7b86; font-size: 14px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+.visualCopy h2 { max-width: 540px; margin: 0; font-size: clamp(48px, 5vw, 76px); font-weight: 800; line-height: .98; letter-spacing: -.055em; }
+.visualCopy > p { max-width: 510px; margin: 24px 0 34px; color: rgba(255,255,255,.76); font-size: 18px; line-height: 1.6; }
+.featureList { display: grid; gap: 18px; }
+.featureList > div { display: grid; grid-template-columns: 42px 1fr; gap: 14px; align-items: center; }
+.featureList svg { width: 42px; height: 42px; padding: 10px; border: 1px solid rgba(255,255,255,.14); border-radius: 13px; background: rgba(255,255,255,.08); color: #ff7b86; }
+.featureList span { display: flex; flex-direction: column; color: rgba(255,255,255,.67); font-size: 13px; line-height: 1.5; }
+.featureList b { color: #fff; font-size: 15px; font-weight: 600; }
+.visualFoot { position: relative; z-index: 2; color: rgba(255,255,255,.45); font-size: 11px; }
+.formPanel { position: relative; display: flex; min-height: 100svh; flex-direction: column; align-items: center; justify-content: center; padding: 64px clamp(32px, 7vw, 100px) 40px; overflow-y: auto; }
+.formCard { width: min(100%, 500px); }
+.formHeading > span { display: block; margin-bottom: 10px; color: #ff4758; font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
+.formHeading h1 { margin: 0; font-size: clamp(38px, 4vw, 52px); font-weight: 800; line-height: 1.04; letter-spacing: -.045em; }
+.formHeading p { margin: 14px 0 28px; color: #6a717d; font-size: 15px; line-height: 1.55; }
+.socialGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.socialGrid button { display: flex; min-height: 52px; align-items: center; justify-content: center; gap: 10px; border: 1px solid #d9dce1; border-radius: 999px; background: #fff; color: #181c25; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer; transition: border-color .2s, background .2s; }
+.socialGrid button:hover { border-color: #aeb2ba; background: #f8f9fa; }
+.socialGrid b { display: flex; width: 22px; height: 22px; align-items: center; justify-content: center; font-size: 17px; }
+.divider { display: flex; align-items: center; gap: 14px; margin: 25px 0; color: #9498a2; font-size: 12px; }
+.divider::before, .divider::after { height: 1px; flex: 1; background: #e4e6e9; content: ""; }
+.form { display: flex; flex-direction: column; gap: 18px; }
+.form > label:not(.checkbox) { display: flex; flex-direction: column; gap: 8px; }
+.form > label > span { font-size: 13px; font-weight: 600; }
+.inputWrap { display: flex; min-height: 54px; align-items: center; gap: 11px; padding: 0 15px; border: 1px solid #d9dce1; border-radius: 12px; background: #fff; transition: border-color .2s, box-shadow .2s; }
+.inputWrap:focus-within { border-color: #ff4758; box-shadow: 0 0 0 3px rgba(255,71,88,.1); }
+.inputWrap > svg { width: 19px; height: 19px; flex: none; color: #9498a2; }
+.inputWrap input, .inputWrap select { min-width: 0; height: 52px; flex: 1; border: 0; outline: 0; background: transparent; color: #181c25; font: inherit; font-size: 14px; }
+.inputWrap input::placeholder { color: #a3a7af; }
+.inputWrap button { display: flex; padding: 5px; border: 0; background: transparent; color: #787d88; cursor: pointer; }
+.inputWrap button svg { width: 18px; height: 18px; }
+.selectWrap { position: relative; padding-left: 4px; }
+.selectWrap select { padding: 0 11px; appearance: none; }
+.selectWrap > svg { position: absolute; right: 15px; pointer-events: none; }
+.formOptions { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.formOptions > a, .switchPrompt a, .checkbox a { color: #ff4758; font-weight: 600; text-decoration: none; }
+.formOptions > a { font-size: 13px; }
+.checkbox { display: flex; align-items: flex-start; gap: 10px; color: #5f6672; font-size: 13px; line-height: 1.5; cursor: pointer; }
+.checkbox input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.checkbox > span { display: flex; width: 19px; height: 19px; flex: none; align-items: center; justify-content: center; margin-top: 1px; border: 1px solid #c7cad0; border-radius: 5px; color: transparent; }
+.checkbox input:checked + span { border-color: #ff4758; background: #ff4758; color: #fff; }
+.checkbox svg { width: 13px; height: 13px; stroke-width: 3; }
+.checkbox small { font-size: 12px; }
+.submitButton { display: flex; min-height: 54px; align-items: center; justify-content: center; gap: 10px; margin-top: 2px; border: 0; border-radius: 999px; background: #ff4758; color: #fff; font-family: inherit; font-size: 15px; font-weight: 600; cursor: pointer; transition: background .2s, transform .2s; }
+.submitButton:hover { background: #eb3448; transform: translateY(-1px); }
+.submitButton svg { width: 18px; height: 18px; }
+.switchPrompt { margin: 25px 0 0; color: #6a717d; font-size: 14px; text-align: center; }
+.passwordChecks { display: grid; grid-template-columns: 1fr 1fr; gap: 7px 12px; margin-top: -8px; }
+.passwordChecks span { display: flex; align-items: center; gap: 6px; color: #9498a2; font-size: 11px; }
+.passwordChecks svg { width: 14px; height: 14px; padding: 2px; border-radius: 50%; background: #e4e6e9; color: #fff; stroke-width: 3; }
+.passwordChecks .checkPassed { color: #158466; }
+.passwordChecks .checkPassed svg { background: #15a883; }
+.mobileTop { display: none; }
+.formFoot { position: absolute; bottom: 18px; margin: 0; color: #a0a4ac; font-size: 11px; text-align: center; }
+
+@media (max-width: 900px) {
+  .authPage { display: block; }
+  .visualPanel { display: none; }
+  .formPanel { min-height: 100svh; justify-content: flex-start; padding: 110px 24px 70px; }
+  .mobileTop { position: absolute; top: 0; right: 0; left: 0; display: flex; height: 70px; align-items: center; justify-content: space-between; padding: 0 24px; border-bottom: 1px solid #e4e6e9; }
+  .mobileTop > a:last-child { display: flex; width: 40px; height: 40px; align-items: center; justify-content: center; border-radius: 50%; color: #181c25; }
+  .mobileTop svg { width: 20px; height: 20px; }
+  .mobileLogo { font-size: 27px; }
+  .formFoot { position: static; margin-top: 38px; }
+}
+
+@media (max-width: 540px) {
+  .formPanel { padding-right: 20px; padding-left: 20px; }
+  .formHeading h1 { font-size: 38px; }
+  .socialGrid { grid-template-columns: 1fr; }
+  .passwordChecks { grid-template-columns: 1fr; }
+}
